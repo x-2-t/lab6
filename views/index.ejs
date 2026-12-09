@@ -1,0 +1,37 @@
+<%- include("partials/header") %>
+
+
+
+
+    <h1 class="text-center"> Famous Quotes - Admin Section </h1>
+
+    <div class="dashboard">
+        <form action="/author/new">
+            <button class="dashboard-btn">
+                <i class="bi bi-person-plus"></i>
+                Add Authors
+            </button>
+
+        </form>
+        <form action="/quote/new">
+            <button class="dashboard-btn">
+                <i class="bi bi-quote"></i>
+                Add Quotes
+            </button>
+        </form>
+
+        <form action="/authors">
+            <button class="dashboard-btn"><i class="bi bi-people"></i>
+                List Authors
+            </button>
+        </form>
+
+        <form action="/quotes">
+            <button class="dashboard-btn"><i class="bi bi-book"></i>
+                List Quotes
+            </button>
+        </form>
+    </div>
+
+
+    <%- include("partials/footer") %>

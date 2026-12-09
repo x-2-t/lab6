@@ -1,0 +1,52 @@
+<%- include("partials/header") %>
+    <%- include("partials/nav") %>
+
+
+        <h1>Adding a new Quote</h1>
+
+        <form method="POST" action="/quote/new" class="px-4">
+
+            <div class="mb-3">
+                Quote:
+                <textarea name="quote" maxlength="200" required></textarea>
+            </div>
+
+            <div class="mb-3">
+                Author:
+                <select name="authorId" required>
+                    <option value="">Select an Author</option>
+
+                    <% for (let i=0; i < authors.length; i++) { %>
+
+                        <option value="<%=authors[i].authorId%>">
+                            <%=authors[i].firstName%>
+                                <%=authors[i].lastName%>
+                        </option>
+                        <% } %>
+                </select>
+            </div>
+
+            <div class="mb-3">
+                Category:
+                <select name="category" required>
+
+                    <option value="">Select a Category</option>
+
+                    <% for (let i=0; i < categories.length; i++) { %>
+
+                        <option value="<%=categories[i].category%>">
+                            <%=categories[i].category%>
+                        </option>
+                        <% } %>
+                </select>
+            </div>
+
+            <div class="mb-3">
+                Likes:
+                <input type="number" name="likes" min="0"><br>
+            </div>
+
+            <button>Add a Quote</button>
+        </form>
+
+        <%- include("partials/footer") %>

@@ -1,0 +1,62 @@
+<%- include("partials/header") %>
+    <%- include("partials/nav") %>
+
+        <h1>Updating a Quote</h1>
+
+        <form method="POST" action="/quote/edit" class="px-4">
+
+            <input type="hidden" name="quoteId" value="<%=quoteInfo[0].quoteId%>">
+
+            <div class="mb-3">
+                Quote:
+                <textarea name="quote" maxlength="200" required><%=quoteInfo[0].quote%></textarea>
+            </div>
+
+
+            <div class="mb-3">
+                Author:
+                <select name="authorId" required>
+
+                    <% for (let i=0; i < authors.length; i++) { %>
+                        <!-- tells the browser which author should be selected when the page loads -->
+                        <option value="<%=authors[i].authorId%>" <% if (authors[i].authorId==quoteInfo[0].authorId) { %>
+                            selected
+                            <% } %>>
+
+                                <%=authors[i].firstName%>
+                                    <%=authors[i].lastName%>
+
+                        </option>
+                        <% } %>
+                </select>
+            </div>
+
+
+            <div class="mb-3">
+                Category:
+                <select name="category" required>
+
+                    <% for (let i=0; i < categories.length; i++) { %>
+
+                        <option value="<%=categories[i].category%>" <% if
+                            (categories[i].category==quoteInfo[0].category) { %>
+                            selected
+                            <% } %>>
+
+                                <%=categories[i].category%>
+
+                        </option>
+                        <% } %>
+                </select>
+            </div>
+
+            <div class="mb-3">
+                Likes:
+                <input type="number" name="likes" min="0" value="<%=quoteInfo[0].likes%>">
+            </div>
+
+            <button>Update Quote</button>
+
+        </form>
+
+        <%- include("partials/footer") %>

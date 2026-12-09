@@ -1,0 +1,75 @@
+body {
+    background-color: #282e28;
+    color: #e8d9b9;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+h1 {
+    color: #e8d9b9;
+    text-align: center;
+    font-size: 3rem;
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+}
+
+.dashboard-btn {
+    background-color: #3b3028;
+    color: #e8d9b9;
+    border: 1px solid #a78c59;
+    border-radius: 1rem;
+    font-size: 1.5rem;
+    padding: 1rem 2rem;
+    width: 14rem
+}
+
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    justify-content: center;
+    gap: 3rem;
+    margin: 3rem auto;
+}
+
+.dashboard-btn i {
+    display: block;
+    font-size: 2rem;
+    color: #a78c59;
+    margin-bottom: 1rem;
+}
+
+.main-nav {
+    background-color: #3b3028;
+    border-bottom: 1px solid #a78c59;
+}
+
+.nav-btn {
+    display: inline-block;
+    color: #e8d9b9;
+    border: 1px solid #a78c59;
+    border-radius: 1rem;
+    padding: 1rem 1rem;
+    margin: 0.25rem;
+    text-decoration: none;
+}
+
+.nav-btn:hover {
+    background-color: #a78c59;
+    color: #282e28;
+}
+
+.dashboard-btn:hover {
+    background-color: #a78c59;
+    color: #282e28;
+}
+
+.footer {
+    text-align: center;
+    color: #e8d9b9;
+    font-size: 0.7rem;
+    margin-top: 3rem;
+}
+
+.footer-logo {
+    width: 8rem;
+    margin-bottom: 1rem;
+}

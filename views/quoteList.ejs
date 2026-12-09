@@ -1,0 +1,20 @@
+<%- include("partials/header") %>
+    <%- include("partials/nav") %>
+
+        <h1>Update/Delete Quotes</h1>
+
+        <div class="px-4">
+            <% for (let i=0; i < quotes.length; i++) { %>
+
+                <a href="/quote/edit?quoteId=<%=quotes[i].quoteId%>">UPDATE</a>
+
+                <a href="/quote/delete?quoteId=<%=quotes[i].quoteId%>">DELETE</a>
+
+                <%=quotes[i].firstName%>
+                    <%=quotes[i].lastName%>
+                        <%=quotes[i].quote%>
+                            <br>
+
+                            <% } %>
+        </div>
+        <%- include("partials/footer") %>
